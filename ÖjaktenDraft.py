@@ -54,6 +54,10 @@ if st.session_state["deltagare"]:
     ])
     st.dataframe(df, hide_index=True)
 
+if st.button("Gå till jaktstartslistan"):
+    st.switch_page("pages/Jaktstart.py")
+
+
 # --- Beräkna jaktstart ---
 st.markdown("""
 Välkomna till Djurgården lördagen den 15 november! Nedan följer startlistan. 
