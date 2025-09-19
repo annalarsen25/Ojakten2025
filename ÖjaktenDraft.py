@@ -5,6 +5,8 @@ st.set_page_config(page_title="Öjakten 2025", layout="centered")
 
 st.title("Öjakten 2025!")
 
+st.sidebar.success("Menu")
+
 st.markdown("""
 Mata in ditt namn och tider (i format minuter:sekunder) för de tre första öarna. Först ut i jaktstarten är den som har tagit det lugnast runt öarna, och den som hetsat får starta sist.🦥  
 """)
